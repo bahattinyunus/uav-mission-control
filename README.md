@@ -82,3 +82,7 @@ uav-mission-control/
 Akademi müfredatı sürekli gelişmektedir. Teorik notlara katkıda bulunmak veya simülatöre yeni acil durum senaryoları eklemek için Pull Request gönderebilirsiniz.
 
 **arch-yunus tarafından ⚔️ ile geliştirilmiştir.**
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
